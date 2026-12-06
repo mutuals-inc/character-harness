@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@pixiv/three-vrm": "^3.4.4",
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.0",
     "fflate": "^0.8.3",
     "marked": "^18.1.2",
     "three": "^0.180.0",
